@@ -6,5 +6,5 @@ pyenchant==3.2.0
 PyPDF==6.21.1
 PySimpleGUI==5.0.8.3
 requests==2.33.0
-soupsieve==2.10.0
+soupsieve==4.0.0
 urllib3==2.8.0
